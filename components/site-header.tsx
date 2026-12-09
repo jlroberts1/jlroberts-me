@@ -1,9 +1,9 @@
 import Link from "next/link";
+import { STOP_REASON_URL } from "@/lib/analytics";
 
 const navLinks = [
   { href: "/#projects", label: "Work" },
   { href: "/#about", label: "About" },
-  { href: "/blog", label: "Blog" },
   { href: "/resume", label: "Resume" },
 ];
 
@@ -26,6 +26,14 @@ export default function SiteHeader() {
             {label}
           </Link>
         ))}
+        <a
+          href={STOP_REASON_URL}
+          className="text-ink-muted transition-colors hover:text-ink"
+          data-umami-event="stopreason-click"
+          data-umami-event-location="nav"
+        >
+          Blog <span aria-hidden>&#8599;</span>
+        </a>
       </nav>
     </header>
   );

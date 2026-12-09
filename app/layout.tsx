@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
+import Umami from "@/components/umami";
 import "./globals.css";
 
 
@@ -53,6 +54,7 @@ export default function RootLayout({
       <body className={`${plexSans.variable} ${plexMono.variable}`}>
         {children}
         <Analytics />
+        <Umami />
         <Script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8991369567072554" />
       </body>
     </html>

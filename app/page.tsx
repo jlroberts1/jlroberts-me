@@ -6,6 +6,7 @@ import ProjectCard from "@/components/project-card";
 import SiteHeader from "@/components/site-header";
 import { SocialLink } from "@/components/social-link";
 import TinybeansCard from "@/components/tinybeans-card";
+import { STOP_REASON_URL } from "@/lib/analytics";
 import {
   independentProjects,
   professionalProjects,
@@ -77,7 +78,12 @@ export default function Home() {
               >
                 Resume
               </Link>
-              <a href={`mailto:${email}`} className={outlineButton}>
+              <a
+                href={`mailto:${email}`}
+                className={outlineButton}
+                data-umami-event="contact-email"
+                data-umami-event-location="hero"
+              >
                 Contact
               </a>
             </div>
@@ -188,6 +194,8 @@ export default function Home() {
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <a
               href={`mailto:${email}`}
+              data-umami-event="contact-email"
+              data-umami-event-location="contact"
               className="inline-flex items-center gap-2 rounded-md bg-ink px-[22px] py-[13px] text-[15px] font-medium text-surface transition-colors hover:bg-ink-raised"
             >
               Email me
@@ -201,6 +209,15 @@ export default function Home() {
 
       <footer className="flex items-center justify-center gap-2 border-t border-line px-6 py-8 text-sm text-ink-faint md:px-12">
         &#169; James Roberts 2026
+        <span aria-hidden>·</span>
+        <a
+          href={STOP_REASON_URL}
+          className="transition-colors hover:text-brand"
+          data-umami-event="stopreason-click"
+          data-umami-event-location="footer"
+        >
+          Writing at stop_reason
+        </a>
       </footer>
     </div>
   );

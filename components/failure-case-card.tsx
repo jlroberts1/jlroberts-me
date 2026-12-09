@@ -37,6 +37,8 @@ export default function FailureCaseCard() {
           href="https://www.youtube.com/@FailureCase"
           target="_blank"
           rel="noopener noreferrer"
+          data-umami-event="project-click"
+          data-umami-event-project="Failure Case"
           className="mt-1 self-start border-b border-ink text-sm font-medium transition-colors hover:border-brand hover:text-brand"
         >
           Watch on YouTube &rarr;

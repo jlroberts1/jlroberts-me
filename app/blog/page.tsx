@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 import { formatDate, getPosts } from "@/lib/posts";
+import { STOP_REASON_URL } from "@/lib/analytics";
 
 export const metadata: Metadata = {
   title: "Blog — James Roberts",
@@ -25,7 +26,18 @@ export default async function Blog() {
         </div>
 
         {posts.length === 0 ? (
-          <p className="text-ink-subtle">Nothing published yet.</p>
+          <p className="text-[17px] leading-[1.6] text-ink-muted">
+            I write at{" "}
+            <a
+              href={STOP_REASON_URL}
+              className="border-b border-ink font-medium text-ink transition-colors hover:border-brand hover:text-brand"
+              data-umami-event="stopreason-click"
+              data-umami-event-location="blog-page"
+            >
+              stop_reason
+            </a>
+            : field notes from running models and agents in production.
+          </p>
         ) : (
           <div className="flex flex-col">
             {posts.map((post) => (

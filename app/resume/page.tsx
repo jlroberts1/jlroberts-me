@@ -28,6 +28,8 @@ export default function Resume() {
         <div className="flex items-center gap-4">
           <a
             href={`mailto:${contact.email}`}
+            data-umami-event="contact-email"
+            data-umami-event-location="resume"
             className="hidden text-sm font-medium text-brand transition-colors hover:text-brand-strong sm:inline"
           >
             {contact.email}
@@ -108,6 +110,8 @@ export default function Resume() {
                     href={`https://${project.url}`}
                     target="_blank"
                     rel="noopener noreferrer"
+                    data-umami-event="project-click"
+                    data-umami-event-project={project.name}
                     className="font-mono text-[12.5px] font-normal text-ink-subtle transition-colors hover:text-brand"
                   >
                     | {project.url}

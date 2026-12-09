@@ -12,6 +12,8 @@ export default function MoonletLabsCard() {
       href="https://moonletlabs.com"
       target="_blank"
       rel="noopener noreferrer"
+      data-umami-event="project-click"
+      data-umami-event-project="Moonlet Labs"
       className="group col-span-full overflow-hidden rounded-[10px] border border-line bg-surface-raised transition-colors hover:border-line-hover"
     >
       <div className="relative h-[200px] bg-[#13131a] md:h-[240px]">

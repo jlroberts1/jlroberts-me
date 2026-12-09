@@ -64,6 +64,8 @@ export default function TinybeansCard() {
           href="https://play.google.com/store/apps/details?id=com.tinybeans"
           target="_blank"
           rel="noopener noreferrer"
+          data-umami-event="project-click"
+          data-umami-event-project="Tinybeans"
           className="self-start border-b border-ink text-sm font-medium transition-colors hover:border-brand hover:text-brand"
         >
           View Android app &rarr;

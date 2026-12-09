@@ -43,6 +43,8 @@ export default function ProjectCard({
           href={link}
           target="_blank"
           rel="noopener noreferrer"
+          data-umami-event="project-click"
+          data-umami-event-project={title}
           className="mt-1 self-start border-b border-ink text-sm font-medium transition-colors hover:border-brand hover:text-brand"
         >
           {linkLabel} &rarr;
