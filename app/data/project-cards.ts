@@ -23,15 +23,3 @@ export const professionalProjects: ProjectCardProps[] = [
     badge: "Previous role",
   },
 ];
-
-export const independentProjects: ProjectCardProps[] = [
-  {
-    title: "Porthole",
-    description:
-      "A debug-only agent that lives inside a running Android app and answers questions about it: what recomposed and why, which frames dropped, and what is holding the main thread.",
-    emphasis: "Kotlin · Compose · MCP server · Apache-2.0",
-    image: "/projects/porthole.svg",
-    link: "https://github.com/gravityrepos/porthole",
-    linkLabel: "View on GitHub",
-  },
-];

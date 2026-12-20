@@ -7,7 +7,6 @@ import SiteHeader from "@/components/site-header";
 import { SocialLink } from "@/components/social-link";
 import TinybeansCard from "@/components/tinybeans-card";
 import {
-  independentProjects,
   professionalProjects,
 } from "@/app/data/project-cards";
 
@@ -143,11 +142,6 @@ export default function Home() {
 
             <h3 className={groupHeading}>Independent projects</h3>
             <FailureCaseCard />
-            <div className={pairGrid}>
-              {independentProjects.map((project) => (
-                <ProjectCard key={project.title} {...project} />
-              ))}
-            </div>
           </div>
         </section>
 
